@@ -2,7 +2,7 @@
   "schemaVersion": "2.0",
   "dapper": {
     "minimumSupportedVersion": "2.1.89",
-    "latestStableVersion": "2.1.89",
+    "latestStableVersion": "2.1.100",
     "packageRange": "[2.1.89,3.0.0)"
   },
   "providerSupport": {

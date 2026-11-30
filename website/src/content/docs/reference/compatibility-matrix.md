@@ -36,9 +36,9 @@ FluentMap registers typed metadata and applies it through the matching materiali
 
 ## Current dependency contract
 
-| Dependency | Supported range | Validated stable baseline |
+| Dependency | Supported range | Required CI baselines |
 | --- | --- | --- |
-| Dapper | `[2.1.89,3.0.0)` | `2.1.89` |
+| Dapper | `[2.1.89,3.0.0)` | `2.1.89`, `2.1.100` |
 | Dommel | `[3.5.3,4.0.0)` | `3.5.3` |
 
 The Dapper range accepts compatible 2.x versions from the minimum onward; it does not pin exactly 2.1.89. Package metadata and this portal are checked against `eng/compatibility-contract.json`.

@@ -165,7 +165,7 @@ The unversioned installation command resolves the latest version available from 
 
 ## Dapper dependency
 
-For FluentMap 3.6.1, the supported Dapper range is \`[2.1.89,3.0.0)\`, with \`2.1.89\` as both the minimum and current validated stable baseline. FluentMap 3.6.0 supports \`[2.1.79,3.0.0)\`. The 3.6.1 NuGet range allows compatible Dapper 2.x versions at or above its minimum; it is not the exact pin \`[2.1.89]\`. Upgrade applications still resolving Dapper 2.1.79 before adopting the FluentMap 3.6.1 baseline.`,
+For FluentMap 3.6.1, the supported Dapper range is \`[2.1.89,3.0.0)\`, with \`2.1.89\` as the minimum and \`2.1.100\` as the latest stable CI target. FluentMap 3.6.0 supports \`[2.1.79,3.0.0)\`. The 3.6.1 NuGet range allows compatible Dapper 2.x versions at or above its minimum; it is not the exact pin \`[2.1.89]\`. Upgrade applications still resolving Dapper 2.1.79 before adopting the FluentMap 3.6.1 baseline.`,
     `## Estado da versão
 
 - Última release estável publicada: \`3.6.0\`.
@@ -176,7 +176,7 @@ O comando de instalação sem versão resolve a versão mais recente disponível
 
 ## Dependência do Dapper
 
-Para o FluentMap 3.6.1, a faixa suportada do Dapper é \`[2.1.89,3.0.0)\`, tendo \`2.1.89\` como mínimo e baseline estável validado atual. O FluentMap 3.6.0 suporta \`[2.1.79,3.0.0)\`. A faixa NuGet da versão 3.6.1 permite versões 2.x compatíveis iguais ou superiores ao seu mínimo; ela não é o pin exato \`[2.1.89]\`. Atualize aplicações que ainda resolvem Dapper 2.1.79 antes de adotar o baseline do FluentMap 3.6.1.`
+Para o FluentMap 3.6.1, a faixa suportada do Dapper é \`[2.1.89,3.0.0)\`, tendo \`2.1.89\` como mínimo e \`2.1.100\` como alvo estável mais recente do CI. O FluentMap 3.6.0 suporta \`[2.1.79,3.0.0)\`. A faixa NuGet da versão 3.6.1 permite versões 2.x compatíveis iguais ou superiores ao seu mínimo; ela não é o pin exato \`[2.1.89]\`. Atualize aplicações que ainda resolvem Dapper 2.1.79 antes de adotar o baseline do FluentMap 3.6.1.`
   ],
   changelog: [
     `## Current release state
@@ -249,17 +249,17 @@ A versão mínima suportada do Dapper agora é \`2.1.89\`; \`2.1.79\` deixou de 
   'compatibility-matrix': [
     `## Current dependency contract
 
-| Dependency | Supported range | Validated stable baseline |
+| Dependency | Supported range | Required CI baselines |
 | --- | --- | --- |
-| Dapper | \`[2.1.89,3.0.0)\` | \`2.1.89\` |
+| Dapper | \`[2.1.89,3.0.0)\` | \`2.1.89\`, \`2.1.100\` |
 | Dommel | \`[3.5.3,4.0.0)\` | \`3.5.3\` |
 
 The Dapper range accepts compatible 2.x versions from the minimum onward; it does not pin exactly 2.1.89. Package metadata and this portal are checked against \`eng/compatibility-contract.json\`.`,
     `## Contrato de dependências atual
 
-| Dependência | Faixa suportada | Baseline estável validado |
+| Dependência | Faixa suportada | Baselines exigidos no CI |
 | --- | --- | --- |
-| Dapper | \`[2.1.89,3.0.0)\` | \`2.1.89\` |
+| Dapper | \`[2.1.89,3.0.0)\` | \`2.1.89\`, \`2.1.100\` |
 | Dommel | \`[3.5.3,4.0.0)\` | \`3.5.3\` |
 
 A faixa do Dapper aceita versões 2.x compatíveis a partir do mínimo; ela não fixa exatamente a 2.1.89. A metadata dos pacotes e este portal são verificados contra \`eng/compatibility-contract.json\`.`

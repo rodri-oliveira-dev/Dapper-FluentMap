@@ -25,7 +25,7 @@ No package changes are recorded beyond the prepared 3.6.1 release.
 
 - Release preflight now rejects a selected version that diverges from the repository's prepared version while retaining explicit `-p:Version` build and pack inputs.
 - Documented the distinction between the latest published release (`3.6.0`) and the prepared, unpublished release (`3.6.1`).
-- Raised the minimum supported Dapper version to 2.1.89 with package range `[2.1.89,3.0.0)`, and consolidated identical minimum/latest-stable compatibility lanes.
+- Raised the minimum supported Dapper version to 2.1.89 with package range `[2.1.89,3.0.0)`, and retain separate minimum/latest-stable compatibility lanes for Dapper 2.1.89 and 2.1.100.
 - Updated certified provider clients to `Microsoft.Data.Sqlite` 10.0.14 and `Oracle.ManagedDataAccess.Core` 23.26.401.
 - Aligned FluentMap-controlled runtime and generated materialization with Dapper 2.1.89 while preserving `netstandard2.0` and the strict-generated Native AOT boundary.
 - Documented the consumer migration from Dapper 2.1.79, the minimum-version range rather than an exact pin, and the upstream ownership of `DynamicParameters`, trimming diagnostics and separate StrongName-package fixes.
