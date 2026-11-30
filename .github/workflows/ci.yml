@@ -78,8 +78,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - dapper-lane: minimum-and-latest-stable
+          - dapper-lane: minimum
             dapper-version: 2.1.89
+          - dapper-lane: latest-stable
+            dapper-version: 2.1.100
 
     steps:
       - name: Checkout

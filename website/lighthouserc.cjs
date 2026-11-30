@@ -6,7 +6,7 @@ module.exports = {
         'http://127.0.0.1:4321/Dapper-FluentMap/getting-started/quick-start/',
         'http://127.0.0.1:4321/Dapper-FluentMap/pt-br/'
       ],
-      numberOfRuns: 1,
+      numberOfRuns: 3,
       settings: {
         chromeFlags: '--no-sandbox'
       }

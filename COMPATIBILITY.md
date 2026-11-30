@@ -34,7 +34,8 @@ Validated in the current matrix:
 
 | Dapper | Status | Notes |
 | --- | --- | --- |
-| `2.1.89` | Validated | Current minimum supported and latest-stable version; validated by one non-duplicated CI lane. |
+| `2.1.89` | Minimum supported | Required minimum-version CI lane. |
+| `2.1.100` | Latest stable | Required latest-stable CI lane; evidence is subject to successful CI and the governed release. |
 
 Known risk: `Dapper.FluentMap` uses public Dapper APIs for type maps/readers, but TypeHandler interoperability depends on resolving `SqlMapper.TypeHandlerCache<T>.Parse(object)` by reflection. This is covered by tests and remains the highest-risk Dapper compatibility boundary.
 
@@ -84,7 +85,7 @@ Validated in the current matrix:
 
 | Dommel | Dapper | Status |
 | --- | --- | --- |
-| `3.5.3` | `2.1.89` | Validated by the current Dommel integration tests. |
+| `3.5.3` | `2.1.89`, `2.1.100` | Covered by the required Dommel integration test lanes. |
 
 Dommel integration is optional and process-wide. It uses global `DommelMapper` resolvers/builders and does not participate in isolated `FluentMapRuntime` configuration.
 
