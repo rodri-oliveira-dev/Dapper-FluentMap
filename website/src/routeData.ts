@@ -1,6 +1,6 @@
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 
-const siteUrl = 'https://rodri-oliveira-dev.github.io/Dapper-FluentMap/';
+const siteUrl = 'https://rodrioliveira.com/Dapper-FluentMap/';
 const repositoryUrl = 'https://github.com/rodri-oliveira-dev/Dapper-FluentMap';
 const imageUrl = `${siteUrl}social/fluentmap-social.png`;
 

@@ -2,8 +2,10 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import { relative, resolve, sep } from 'node:path';
 
 const dist = resolve(import.meta.dirname, '../dist');
-const site = 'https://rodri-oliveira-dev.github.io';
+const site = 'https://rodrioliveira.com';
 const basePath = '/Dapper-FluentMap/';
+const portal = `${site}${basePath}`;
+const socialImage = `${portal}social/fluentmap-social.png`;
 const failures = [];
 const pages = [];
 
@@ -56,6 +58,10 @@ for (const file of pages) {
     const matches = meta(html, key, value);
     if (matches.length !== 1 || !matches[0].content) fail(file, `missing ${value}`);
   }
+  for (const [key, name, value] of [['property', 'og:url', expected], ['property', 'og:image', socialImage], ['name', 'twitter:image', socialImage]]) {
+    const matches = meta(html, key, name);
+    if (matches.length !== 1 || matches[0].content !== value) fail(file, `${name} must be ${value}`);
+  }
   for (const anchor of tags(html, 'a')) {
     const href = anchor.href;
     if (href?.startsWith(`${site}${basePath}`)) linked.add(href);
@@ -77,8 +83,29 @@ for (const file of pages) {
     try {
       const graph = JSON.parse(scripts[0][1])['@graph'];
       const types = new Set(graph.flatMap((item) => Array.isArray(item['@type']) ? item['@type'] : [item['@type']]));
+      const node = (type) => graph.find((item) => [].concat(item['@type']).includes(type));
+      const software = node('SoftwareSourceCode');
+      const softwareId = `${portal}#software`;
       if (!types.has('SoftwareSourceCode')) fail(file, 'JSON-LD missing SoftwareSourceCode');
-      if (route !== basePath && route !== `${basePath}pt-br/`) for (const type of ['TechArticle', 'BreadcrumbList']) if (!types.has(type)) fail(file, `JSON-LD missing ${type}`);
+      else if (software['@id'] !== softwareId || software.url !== portal) fail(file, 'JSON-LD SoftwareSourceCode must use the canonical portal URL and ID');
+      if (route !== basePath && route !== `${basePath}pt-br/`) {
+        for (const type of ['TechArticle', 'BreadcrumbList']) if (!types.has(type)) fail(file, `JSON-LD missing ${type}`);
+        const article = node('TechArticle');
+        if (article && (article['@id'] !== `${expected}#article` || article.url !== expected ||
+            article.image !== socialImage || article.about?.['@id'] !== softwareId ||
+            article.isPartOf?.['@id'] !== softwareId)) fail(file, 'JSON-LD TechArticle URLs and IDs must use the canonical domain');
+        const breadcrumb = node('BreadcrumbList');
+        if (breadcrumb) {
+          const home = pt ? `${portal}pt-br/` : portal;
+          const items = breadcrumb.itemListElement;
+          const section = expected.slice(home.length).split('/')[0];
+          if (breadcrumb['@id'] !== `${expected}#breadcrumb` || !Array.isArray(items) ||
+              ![2, 3].includes(items.length) || items[0]?.item !== home ||
+              items.at(-1)?.item !== expected || (items.length === 3 && items[1]?.item !== `${home}${section}/`)) {
+            fail(file, 'JSON-LD BreadcrumbList must use canonical URLs for the localized home, section and current page');
+          }
+        }
+      }
     } catch (error) { fail(file, `invalid JSON-LD: ${error.message}`); }
   }
   if (title) { const owners = titles.get(title) ?? []; owners.push(file); titles.set(title, owners); }

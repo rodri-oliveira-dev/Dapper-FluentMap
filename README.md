@@ -124,7 +124,7 @@ The current compatibility contract requires Dapper `[2.1.89,3.0.0)`. This is a m
 
 ## Documentation
 
-The bilingual documentation portal is planned for `https://rodri-oliveira-dev.github.io/Dapper-FluentMap/`. Until its deployment is confirmed, use the linked repository-local sources as fallbacks.
+The bilingual documentation portal is planned for `https://rodrioliveira.com/Dapper-FluentMap/`. Until its deployment is confirmed, use the linked repository-local sources as fallbacks.
 
 | Topic | Portal source | Repository guide |
 | --- | --- | --- |

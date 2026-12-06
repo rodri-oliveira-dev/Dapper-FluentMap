@@ -3,7 +3,7 @@ import { resolve, sep } from 'node:path';
 
 const dist = resolve(import.meta.dirname, '../dist');
 const repositoryRoot = resolve(import.meta.dirname, '../..');
-const siteUrl = 'https://rodri-oliveira-dev.github.io/Dapper-FluentMap/';
+const siteUrl = 'https://rodrioliveira.com/Dapper-FluentMap/';
 const editUrl = 'https://github.com/rodri-oliveira-dev/Dapper-FluentMap/edit/main/';
 const blobUrl = 'https://github.com/rodri-oliveira-dev/Dapper-FluentMap/blob/main/';
 const files = [];
