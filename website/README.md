@@ -1,6 +1,6 @@
 # Dapper FluentMap documentation portal
 
-This directory contains the bilingual Astro/Starlight portal published at `https://rodri-oliveira-dev.github.io/Dapper-FluentMap/`.
+This directory contains the bilingual Astro/Starlight portal published at `https://rodrioliveira.com/Dapper-FluentMap/`.
 
 Its validation and localization approach was informed by the MIT-licensed [ADR Guard documentation portal](https://github.com/rodri-oliveira-dev/adr-guard). FluentMap uses its own content, components, visual tokens, brand assets, and route model.
 
