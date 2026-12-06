@@ -2,7 +2,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import { relative, resolve, sep } from 'node:path';
 
 const dist = resolve(import.meta.dirname, '../dist');
-const site = 'https://rodri-oliveira-dev.github.io';
+const site = 'https://rodrioliveira.com';
 const basePath = '/Dapper-FluentMap/';
 const failures = [];
 const pages = [];
