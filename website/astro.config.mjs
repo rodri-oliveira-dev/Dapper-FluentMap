@@ -11,7 +11,7 @@ const section = (en, pt, directory) => ({
 });
 
 export default defineConfig({
-  site: 'https://rodri-oliveira-dev.github.io',
+  site: 'https://rodrioliveira.com',
   base: '/Dapper-FluentMap',
   trailingSlash: 'always',
   integrations: [
