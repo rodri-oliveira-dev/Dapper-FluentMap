@@ -27,16 +27,16 @@
     "audit:lighthouse": "node scripts/audit-lighthouse.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.7",
+    "@astrojs/sitemap": "3.7.8",
     "@astrojs/starlight": "0.43.3",
-    "astro": "7.4.14",
+    "astro": "7.5.1",
     "sharp": "0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "chrome-launcher": "1.2.3",
-    "html-validate": "11.27.0",
-    "lighthouse": "13.7.0",
+    "html-validate": "11.29.0",
+    "lighthouse": "13.8.0",
     "pa11y-ci": "5.0.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
