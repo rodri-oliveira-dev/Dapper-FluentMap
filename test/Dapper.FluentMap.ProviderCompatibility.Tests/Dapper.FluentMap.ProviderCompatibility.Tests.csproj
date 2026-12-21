@@ -2,10 +2,10 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <IsPackable>false</IsPackable>
-    <SqlClientPackageVersion Condition="'$(SqlClientPackageVersion)' == ''">8.0.0</SqlClientPackageVersion>
-    <SqliteClientPackageVersion Condition="'$(SqliteClientPackageVersion)' == ''">11.0.0</SqliteClientPackageVersion>
-    <MySqlConnectorPackageVersion Condition="'$(MySqlConnectorPackageVersion)' == ''">3.0.0</MySqlConnectorPackageVersion>
-    <NpgsqlPackageVersion Condition="'$(NpgsqlPackageVersion)' == ''">11.0.0</NpgsqlPackageVersion>
+    <SqlClientPackageVersion Condition="'$(SqlClientPackageVersion)' == ''">7.1.2</SqlClientPackageVersion>
+    <SqliteClientPackageVersion Condition="'$(SqliteClientPackageVersion)' == ''">10.0.15</SqliteClientPackageVersion>
+    <MySqlConnectorPackageVersion Condition="'$(MySqlConnectorPackageVersion)' == ''">2.6.2</MySqlConnectorPackageVersion>
+    <NpgsqlPackageVersion Condition="'$(NpgsqlPackageVersion)' == ''">10.0.4</NpgsqlPackageVersion>
     <OracleManagedDataAccessPackageVersion Condition="'$(OracleManagedDataAccessPackageVersion)' == ''">23.26.401</OracleManagedDataAccessPackageVersion>
     <FirebirdClientPackageVersion Condition="'$(FirebirdClientPackageVersion)' == ''">10.3.4</FirebirdClientPackageVersion>
   </PropertyGroup>
@@ -21,7 +21,7 @@
     <PackageReference Include="FirebirdSql.Data.FirebirdClient" Version="$(FirebirdClientPackageVersion)" />
     <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" PrivateAssets="all" />
     <!-- Pin the patched transitive dependency for GHSA-jhxf-6qff-p2jg. -->
-    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" PrivateAssets="all" />
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" PrivateAssets="all" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="xunit.v3" Version="4.0.4" />
